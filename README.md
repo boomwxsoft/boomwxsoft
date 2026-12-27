@@ -193,7 +193,7 @@ BoomWorks / BoomWxSoft 出品的 Windows 桌面工具套件，涵盖定时任务
 
 一次输入全网搜索，高效多引擎搜索工具，支持100多个国内外搜索引擎。
 
-![超级网搜 - 主界面](https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/bd91f916d41f453e95e91197aea508ed~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYm9vbXd4c29mdA==:q75.awebp?rk3s=f64ab15b&x-expires=1798955647&x-signature=AXsh4Mc4sKVwLgVna2%2FD2sJQURmU%3D)
+![超级网搜 - 主界面](https://i-blog.csdnimg.cn/blog_migrate/d732883ed79a5e2600087ed89c8cad90.png)
 
 *↑↑↑ 超级网搜 - 主界面*
 
